@@ -2207,7 +2207,7 @@
     "id": 161,
     "category": "signs",
     "vehicleCode": "all",
-    "imagePath": "assets/images/sign_and_roadmarking_images/questionID_161.png",
+    "imagePath": "assets/images/sign_and_roadmarking_images/questionID_161&184&303.png",
     "text": "A continuous yellow line is painted along the left edge of the roadway. What restriction does this marking normally indicate?",
     "options": [
       "Parking alongside the line is prohibited, although it may serve as a shoulder where permitted",
@@ -2237,7 +2237,7 @@
     "id": 163,
     "category": "signs",
     "vehicleCode": "all",
-    "imagePath": "assets/images/sign_and_roadmarking_images/questionID_163.png",
+    "imagePath": "assets/images/sign_and_roadmarking_images/questionID_163&302.png",
     "text": "White zig-zag markings are painted on the approach to a pedestrian crossing. Why are these markings provided?",
     "options": [
       "To identify an area where overtaking is recommended",
